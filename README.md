@@ -21,15 +21,19 @@ Source: [Olist Brazilian E-Commerce Dataset – Kaggle](https://www.kaggle.com/d
 
 The dataset contains information about Brazilian e-commerce orders, customers, products, payments, reviews, and sellers.
 
-### Tables Used
+## Database Tables
 
-olist_customers - Customer information
-olist_orders - Order details and timestamps
-olist_order_items - Products purchased in each order
-olist_order_payments - Payment methods and transactions
-olist_order_reviews - Customer ratings and reviews
-olist_products - Product details and categories
-product_category_translation - Portuguese-to-English category translations
+The project uses seven relational tables from the Olist dataset.
+
+| Table Name | Information Stored |
+|:---|:---|
+| `olist_customers` | Customer IDs, city, state and ZIP code |
+| `olist_orders` | Order status, purchase and delivery timestamps |
+| `olist_order_items` | Products purchased, seller IDs, prices and freight charges |
+| `olist_order_payments` | Payment types, installments and payment values |
+| `olist_order_reviews` | Customer ratings, review comments and timestamps |
+| `olist_products` | Product categories, dimensions, weight and descriptions |
+| `product_category_translation` | English translations of product category names |
 
 ## Project Workflow
 
@@ -97,6 +101,7 @@ The project includes 26 business analysis queries covering the following areas:
 
 ## Repository Structure
 
+```text
 olist-ecommerce-sql-analysis/
 │
 ├── README.md
@@ -106,6 +111,8 @@ olist-ecommerce-sql-analysis/
 │   └── 02_business_analysis.sql
 │
 └── outputs/
+    └── (query results and analysis outputs)
+```
 
 ## Key Learning Outcomes
 
