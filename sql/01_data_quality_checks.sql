@@ -1,7 +1,7 @@
 /*
 PROJECT: Brazilian E-Commerce SQL Analysis
 DATASET: Olist Brazilian E-Commerce Dataset
-DATABASE: PgAdmin4
+DATABASE: PostgreSQL
 
 FILE: Data Quality Checks
 
