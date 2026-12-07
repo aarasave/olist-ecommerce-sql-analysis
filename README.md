@@ -111,7 +111,7 @@ olist-ecommerce-sql-analysis/
 │   └── 02_business_analysis.sql
 │
 └── outputs/
-    └── (query results and analysis outputs)
+    └── query_results.md
 ```
 
 ## Key Learning Outcomes
